@@ -2,7 +2,7 @@
 Need help with Allim? We’re here for you.
 Allim (from the Korean word for “alarm”) helps you save stores, create reminders, and receive alerts when you’re nearby so you never forget what to do or buy.
 ## Contact Support
-- **Email:** YOUR_SUPPORT_EMAIL_HERE
+- **Email:** jjamesubongdev@gmail.com
 - **Response time:** We typically respond within 24–72 hours
 ## Common Help Topics
 ### 1) Nearby alerts are not working
@@ -39,6 +39,9 @@ When you email support, include:
 This helps us resolve your issue faster.
 ## Privacy
 For information on how we handle data, please visit our Privacy Policy:  
-[Privacy Policy](https://YOUR_GITHUB_USERNAME.github.io/allim-privacy-policy/)
+[Privacy Policy](https://github.com/kor3a/allim-privacy-policy/blob/main/index.md)
 ---
 © 2026 Allim. All rights reserved.
+
+## Using Allim with AI assistants
+You can connect Allim to Claude, ChatGPT, Grok or Muse and manage your lists by asking. See [Allim for AI Assistants](https://github.com/kor3a/allim-privacy-policy/blob/main/ai-connector.md).

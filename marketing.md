@@ -20,7 +20,7 @@ Allim helps you take action at the right place and right time.
 ## Download
 Allim is available on the App Store.
 ## Support & Privacy
-- **Support:** https://YOUR_GITHUB_USERNAME.github.io/allim-privacy-policy/support/
-- **Privacy Policy:** https://YOUR_GITHUB_USERNAME.github.io/allim-privacy-policy/
+- **Support:** https://github.com/kor3a/allim-privacy-policy/blob/main/support.md
+- **Privacy Policy:** https://github.com/kor3a/allim-privacy-policy/blob/main/index.md
 ## Contact
 - **Email:** jjamesubongdev@gmail.com
